@@ -1,0 +1,33 @@
+weights <PROJECT_ROOT>/Revision_2026/runs/bdd_y11n_640_e100/weights/best.pt <PROJECT_ROOT>/Revision_2026/runs/bdd_s2_e50/weights/best.pt K 20 suffix _e100_k20
+YOLO11n summary (fused): 101 layers, 2,582,737 parameters, 0 gradients, 6.3 GFLOPs
+val beta 0.0 0.4254
+val beta 0.5 0.4697
+val beta 1.0 0.4718
+{'beta': 1.0, 'topk': 20, 'baseline_mean_AP50': 0.485, 'baseline_mean_AP50_95': 0.164, 'cascade_mean_AP50': 0.483, 'cascade_mean_AP50_95': 0.183}
+red baseline 0.579 -> cascade 0.584
+green baseline 0.636 -> cascade 0.648
+yellow baseline 0.239 -> cascade 0.216
+{
+ "n_images": 1500,
+ "base": 0.48455175650562615,
+ "cascade": 0.48260827799289086,
+ "diff": -0.0021842340153224453,
+ "diff_ci95": [
+  -0.022846768861569892,
+  0.017895666806878107
+ ],
+ "per_class_diff_ci95": {
+  "0": [
+   -0.014155212033860373,
+   0.026230804123739175
+  ],
+  "1": [
+   -0.0057902254276117615,
+   0.029417778320526215
+  ],
+  "2": [
+   -0.07629077832097982,
+   0.03075071870792448
+  ]
+ }
+}

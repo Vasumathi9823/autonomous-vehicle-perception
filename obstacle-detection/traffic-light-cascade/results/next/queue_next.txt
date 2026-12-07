@@ -1,0 +1,17 @@
+2026-11-28 23:08:20 start bstld_p2_1280
+2026-11-28 23:11:09 bdd K20 eval with existing second stage
+2026-11-28 23:21:30 bdd K20 eval exit 0
+2026-11-28 23:21:45 bdd K20 bootstrap exit 0
+2026-11-28 23:21:45 build BDD crops with the BSTLD recipe
+2026-11-28 23:34:18 build exit 0
+2026-11-28 23:34:18 start bdd_s2r4_e50
+2026-11-29 06:08:34 end bstld_p2_1280 exit 0
+2026-11-29 06:11:57 P2 eval: predict test
+2026-11-29 06:17:38 P2 predict test exit 0
+2026-11-29 06:18:16 P2 predict val exit 0
+2026-11-29 06:35:43 P2 cascade eval exit 0
+2026-11-29 06:35:43 P2 EVAL FINISHED
+2026-11-29 10:36:23 end bdd_s2r4_e50 exit 0
+2026-11-29 10:43:00 bdd r4 K20 eval exit 0
+2026-11-29 10:43:09 bdd r4 K20 bootstrap exit 0
+2026-11-29 10:43:09 BDD RECIPE LANE FINISHED

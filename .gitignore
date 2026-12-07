@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.engine
+*.onnx
+data/
+runs/
+wandb/
+*.zip
+.env
+.DS_Store
+Thumbs.db

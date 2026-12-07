@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 200" width="1000" height="200" role="img" aria-labelledby="t d">
+  <title id="t">Two stage cascade: find, crop, read, decide</title>
+  <desc id="d">Animated pipeline. A camera frame is resized for stage 1, stage 1 proposes where traffic lights are, full resolution crops go to stage 2, which reads the state, and the controller decides to stop or go.</desc>
+  <defs>
+    <marker id="ar" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 z" fill="#5b7fa8"/></marker>
+    <style>
+      .box{fill:#f2f7fd;stroke:#3b6ea5;stroke-width:1.6}
+      .net{fill:#e1ecfb;stroke:#1f4e8c;stroke-width:2}
+      .ctl{fill:#e6f7ec;stroke:#2a8f4f;stroke-width:1.8}
+      .h{font:700 14px "Segoe UI",Helvetica,Arial,sans-serif;fill:#14304f;text-anchor:middle}
+      .s{font:12px "Segoe UI",Helvetica,Arial,sans-serif;fill:#41627f;text-anchor:middle}
+    </style>
+  </defs>
+  <rect width="1000" height="200" rx="14" fill="#ffffff" stroke="#d5e2f1"/>
+  <g fill="none" stroke="#5b7fa8" stroke-width="2" marker-end="url(#ar)">
+    <line x1="150" y1="100" x2="188" y2="100"/>
+    <line x1="326" y1="100" x2="364" y2="100"/>
+    <line x1="502" y1="100" x2="540" y2="100"/>
+    <line x1="678" y1="100" x2="716" y2="100"/>
+    <line x1="854" y1="100" x2="880" y2="100"/>
+  </g>
+  <g>
+    <rect class="box" x="14" y="62" width="136" height="76" rx="10"/>
+    <text class="h" x="82" y="92">Camera image</text><text class="s" x="82" y="112">1280 × 720</text>
+    <rect class="box" x="188" y="62" width="138" height="76" rx="10"/>
+    <text class="h" x="257" y="92">Resize</text><text class="s" x="257" y="112">640 or 960 wide</text>
+    <rect class="net" x="364" y="52" width="138" height="96" rx="10"/>
+    <text class="h" x="433" y="82">Stage 1</text><text class="s" x="433" y="102">YOLO11n · where?</text><text class="s" x="433" y="122">top 20 proposals</text>
+    <rect class="box" x="540" y="62" width="138" height="76" rx="10"/>
+    <text class="h" x="609" y="92">Full resolution</text><text class="s" x="609" y="112">crops 160 × 160</text>
+    <rect class="net" x="716" y="52" width="138" height="96" rx="10"/>
+    <text class="h" x="785" y="82">Stage 2</text><text class="s" x="785" y="102">YOLO11n · which state?</text><text class="s" x="785" y="122">red · yellow · green</text>
+    <rect class="ctl" x="880" y="62" width="106" height="76" rx="10"/>
+    <text class="h" x="933" y="92">Control</text><text class="s" x="933" y="112">stop or go</text>
+  </g>
+  <!-- feedback to the vehicle -->
+  <path d="M933 138 L933 178 L82 178 L82 138" fill="none" stroke="#2a8f4f" stroke-width="1.8" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+  <text class="s" x="507" y="172">speed and steering commands to the vehicle, then the next frame</text>
+  <!-- travelling packet -->
+  <circle r="6" fill="#e63946">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M14 100 L986 100 L986 100"/>
+    <animate attributeName="fill" calcMode="discrete" values="#5b7fa8;#1f4e8c;#1f4e8c;#2a8f4f;#e63946;#2a8f4f" keyTimes="0;0.18;0.40;0.64;0.82;0.95" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle r="3" fill="#ffffff">
+    <animateMotion dur="7s" repeatCount="indefinite" path="M14 100 L986 100 L986 100"/>
+  </circle>
+</svg>

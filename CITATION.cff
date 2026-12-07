@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below. A manuscript is in preparation and will be added here."
+title: "Autonomous Vehicle Perception: Efficient Recognition of Distant Traffic Lights on a Scaled Testbed"
+type: software
+authors:
+  - family-names: "Raman"
+    given-names: "Vasumathi"
+    affiliation: "Dynamics and Control Lab, Department of Electrical Engineering, Indian Institute of Technology Madras"
+version: "0.1.0"
+date-released: "2026-12-09"
+license: MIT
+repository-code: "https://github.com/Vasumathi9823/autonomous-vehicle-perception"
+keywords:
+  - autonomous vehicles
+  - traffic light recognition
+  - small object detection
+  - YOLO
+  - scaled testbed
+  - Jetson

@@ -1,0 +1,11 @@
+# Versions used for the reported results (Python 3.10, CUDA 12.8). Newer versions will usually work.
+ultralytics==8.4.56
+torch>=2.7.1
+torchvision
+opencv-python>=4.10
+numpy>=1.26,<2
+matplotlib>=3.10
+pillow>=11
+scipy
+pandas
+PyMuPDF          # only for rendering the block diagram

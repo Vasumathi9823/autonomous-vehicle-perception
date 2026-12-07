@@ -1,0 +1,453 @@
+[
+ {
+  "n": 1,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_411_png.rf.1bf98b268fd0be2f12090506822d22ab.jpg",
+  "cls": 6,
+  "box": [
+   0.791146,
+   0.296296,
+   0.028125,
+   0.018519
+  ]
+ },
+ {
+  "n": 2,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_740_png.rf.582db6193c7296c7b0052c8f3eced910.jpg",
+  "cls": 6,
+  "box": [
+   0.6671875,
+   0.29375,
+   0.0359375,
+   0.1109375
+  ]
+ },
+ {
+  "n": 3,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_740_png.rf.582db6193c7296c7b0052c8f3eced910.jpg",
+  "cls": 5,
+  "box": [
+   0.665625,
+   0.26171875,
+   0.0125,
+   0.0171875
+  ]
+ },
+ {
+  "n": 4,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_256_png.rf.330ad2edc51a8e32fb9fe69895a25215.jpg",
+  "cls": 6,
+  "box": [
+   0.595313,
+   0.425781,
+   0.013281,
+   0.009375
+  ]
+ },
+ {
+  "n": 5,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_76_png.rf.15fb413a5ec9a2e29516e47044c4ff77.jpg",
+  "cls": 7,
+  "box": [
+   0.595313,
+   0.4125,
+   0.00625,
+   0.014063
+  ]
+ },
+ {
+  "n": 6,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_370_png.rf.f40a838f45999467010398cb87a686b1.jpg",
+  "cls": 5,
+  "box": [
+   0.441667,
+   0.399852,
+   0.016667,
+   0.023259
+  ]
+ },
+ {
+  "n": 7,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_374_png.rf.a94a81a242a55a2d1c69e240be86ccef.jpg",
+  "cls": 5,
+  "box": [
+   0.569375,
+   0.38762,
+   0.017917,
+   0.033769
+  ]
+ },
+ {
+  "n": 8,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_376_png.rf.2abda241f3d87d1fcb7609a0b17c9047.jpg",
+  "cls": 7,
+  "box": [
+   0.627188,
+   0.394287,
+   0.018958,
+   0.032278
+  ]
+ },
+ {
+  "n": 9,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_230_png.rf.e0d663fd9b493b3812dccbaaaa937c43.jpg",
+  "cls": 7,
+  "box": [
+   0.595313,
+   0.409375,
+   0.014844,
+   0.014063
+  ]
+ },
+ {
+  "n": 10,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_37_png.rf.27806478cfca19492b82e364b248cba2.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.397656,
+   0.00625,
+   0.0125
+  ]
+ },
+ {
+  "n": 11,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_38_png.rf.a10fbe8d9f8efb23a47359212f8a3afc.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.4,
+   0.007812,
+   0.016406
+  ]
+ },
+ {
+  "n": 12,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_88_png.rf.58d6ea860023a134e81d1ecca992cb6c.jpg",
+  "cls": 5,
+  "box": [
+   0.534271,
+   0.389667,
+   0.016875,
+   0.02363
+  ]
+ },
+ {
+  "n": 13,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_93_png.rf.7f042e956009a14b6cbe8c2c79aaa516.jpg",
+  "cls": 5,
+  "box": [
+   0.385417,
+   0.389546,
+   0.020833,
+   0.014546
+  ]
+ },
+ {
+  "n": 14,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_94_png.rf.8a090ff16622725790e752d4e91fd87f.jpg",
+  "cls": 5,
+  "box": [
+   0.355104,
+   0.389667,
+   0.016875,
+   0.02363
+  ]
+ },
+ {
+  "n": 15,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_95_png.rf.015dbda4ea3acbd4ba77a5738938031c.jpg",
+  "cls": 5,
+  "box": [
+   0.305833,
+   0.389472,
+   0.02,
+   0.030056
+  ]
+ },
+ {
+  "n": 16,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_690_png.rf.2eeced7810a15534daa051768db03fe5.jpg",
+  "cls": 6,
+  "box": [
+   0.628125,
+   0.40390625,
+   0.009375,
+   0.0140625
+  ]
+ },
+ {
+  "n": 17,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_126_png.rf.a5a438c485edf046175b4cc24a5925ab.jpg",
+  "cls": 6,
+  "box": [
+   0.59375,
+   0.428125,
+   0.005469,
+   0.015625
+  ]
+ },
+ {
+  "n": 18,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_103_png.rf.02c3c675575a04c39523c40c2a7bbdba.jpg",
+  "cls": 5,
+  "box": [
+   0.142859,
+   0.394843,
+   0.017859,
+   0.011907
+  ]
+ },
+ {
+  "n": 19,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_115_png.rf.7dc9f49d3154e626965b3f37284ac6b5.jpg",
+  "cls": 7,
+  "box": [
+   0.12375,
+   0.411694,
+   0.010833,
+   0.014389
+  ]
+ },
+ {
+  "n": 20,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_169_png.rf.22cf98276658e69e2806509ebb9efc31.jpg",
+  "cls": 6,
+  "box": [
+   0.602156,
+   0.372454,
+   0.020349,
+   0.028083
+  ]
+ },
+ {
+  "n": 21,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_171_png.rf.079fcb0572f6b93513b4186dfdb4ba65.jpg",
+  "cls": 6,
+  "box": [
+   0.606146,
+   0.365602,
+   0.027292,
+   0.028796
+  ]
+ },
+ {
+  "n": 22,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_528_png.rf.a48158070459a8b131aa8a291e6b2307.jpg",
+  "cls": 5,
+  "box": [
+   0.19453125,
+   0.38125,
+   0.0109375,
+   0.0125
+  ]
+ },
+ {
+  "n": 23,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_544_png.rf.465c7924406ab5b2cb9932fd6154e81b.jpg",
+  "cls": 5,
+  "box": [
+   0.28515625,
+   0.425,
+   0.0109375,
+   0.0140625
+  ]
+ },
+ {
+  "n": 24,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-object-detection_left_image_600_png.rf.171ff2cacaade64e93164137a66d2570.jpg",
+  "cls": 7,
+  "box": [
+   0.571875,
+   0.44296875,
+   0.00625,
+   0.009375
+  ]
+ },
+ {
+  "n": 25,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_320_png.rf.f42016041f1df21b14677db02bb8013f.jpg",
+  "cls": 5,
+  "box": [
+   0.5875,
+   0.396875,
+   0.013281,
+   0.017969
+  ]
+ },
+ {
+  "n": 26,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_321_png.rf.76af27e8007ce95e25c8f82548ca1a97.jpg",
+  "cls": 5,
+  "box": [
+   0.5875,
+   0.396875,
+   0.013281,
+   0.017969
+  ]
+ },
+ {
+  "n": 27,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_324_png.rf.b705a4a6078adb4c314453fb9bebef0f.jpg",
+  "cls": 5,
+  "box": [
+   0.58125,
+   0.388281,
+   0.013281,
+   0.017969
+  ]
+ },
+ {
+  "n": 28,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_329_png.rf.b8d158a57962a17e1e2a96028eaf107a.jpg",
+  "cls": 5,
+  "box": [
+   0.56875,
+   0.377344,
+   0.013281,
+   0.021094
+  ]
+ },
+ {
+  "n": 29,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_40_png.rf.8a8562c1a5f39170b122d0a642cdaddb.jpg",
+  "cls": 5,
+  "box": [
+   0.596094,
+   0.399219,
+   0.007812,
+   0.0125
+  ]
+ },
+ {
+  "n": 30,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_41_png.rf.1d16304d81cd152d6aab9b205afcb582.jpg",
+  "cls": 5,
+  "box": [
+   0.594531,
+   0.396875,
+   0.009375,
+   0.014063
+  ]
+ },
+ {
+  "n": 31,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_4_png.rf.991807ebd2b473e48c64ef1f592f2f20.jpg",
+  "cls": 6,
+  "box": [
+   0.595313,
+   0.427344,
+   0.005469,
+   0.015625
+  ]
+ },
+ {
+  "n": 32,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_50_png.rf.690f4842435bf47a2348f9c90325d99b.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.400781,
+   0.010156,
+   0.017969
+  ]
+ },
+ {
+  "n": 33,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_52_png.rf.9bff4e7dfbd54329c3dba76b57f427d3.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.396875,
+   0.010937,
+   0.010937
+  ]
+ },
+ {
+  "n": 34,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_53_png.rf.8c9bddc99a7ad328a5f162cab7f4cf85.jpg",
+  "cls": 5,
+  "box": [
+   0.594531,
+   0.400781,
+   0.010937,
+   0.026562
+  ]
+ },
+ {
+  "n": 35,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_8_png.rf.e4a3c930be57c493ae8f2e19b17516e7.jpg",
+  "cls": 6,
+  "box": [
+   0.595313,
+   0.428125,
+   0.007031,
+   0.010937
+  ]
+ },
+ {
+  "n": 36,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_9_png.rf.a6c9cd35d2b221a0e0aa33cc75f41854.jpg",
+  "cls": 6,
+  "box": [
+   0.595313,
+   0.428125,
+   0.007812,
+   0.008594
+  ]
+ },
+ {
+  "n": 37,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/deft-hd-images_left_image_189_png.rf.0b93e884160d0a30e6da86d4acff990c.jpg",
+  "cls": 6,
+  "box": [
+   0.712917,
+   0.315824,
+   0.0175,
+   0.023981
+  ]
+ },
+ {
+  "n": 38,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_171_png.rf.eee423fd7435bc7f5fc3e607bb6e2a2e.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.399219,
+   0.010156,
+   0.021094
+  ]
+ },
+ {
+  "n": 39,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_175_png.rf.e336da11cbde9cd04a4b6f7ad18ca1e8.jpg",
+  "cls": 5,
+  "box": [
+   0.594531,
+   0.4,
+   0.01875,
+   0.016406
+  ]
+ },
+ {
+  "n": 40,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_177_png.rf.9f473aa81a42197b55ee8f57007db2df.jpg",
+  "cls": 5,
+  "box": [
+   0.595313,
+   0.399219,
+   0.014844,
+   0.015625
+  ]
+ },
+ {
+  "n": 41,
+  "image": "<PROJECT_ROOT>/Revision_2026/data/deft_v2/images/detf-traffic-sign-detection_left_image_203_png.rf.c01c74bdc5c70127c54e9e1131c8e0a5.jpg",
+  "cls": 5,
+  "box": [
+   0.59375,
+   0.396875,
+   0.009375,
+   0.015625
+  ]
+ }
+]

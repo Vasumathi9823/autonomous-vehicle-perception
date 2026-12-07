@@ -1,0 +1,24 @@
+YOLO11n-p2 summary (fused): 121 layers, 2,659,264 parameters, 0 gradients, 10.2 GFLOPs
+p2_1280 test frames 8334 mAP50 4cls 0.640 3states 0.850 weighted 0.823 {'red': 0.799, 'green': 0.886, 'yellow': 0.866, 'off': 0.009}
+YOLO11n-p2 summary (fused): 121 layers, 2,659,264 parameters, 0 gradients, 10.2 GFLOPs
+p2_1280 val frames 719 mAP50 4cls 0.639 3states 0.718 weighted 0.806 {'red': 0.861, 'green': 0.926, 'yellow': 0.366, 'off': 0.403}
+YOLO11n-p2 summary (fused): 121 layers, 2,659,264 parameters, 0 gradients, 10.2 GFLOPs
+val stage 2 done 26 s
+val beta {0.0: 0.6975632296521855, 0.5: 0.6990565363195196, 1.0: 0.6939070850798102} -> 0.5
+val topk 1 mAP50 3 states 0.200 (t1 0.02), mean crops 0.68
+val topk 2 mAP50 3 states 0.390 (t1 0.02), mean crops 1.26
+val topk 3 mAP50 3 states 0.526 (t1 0.02), mean crops 1.80
+val topk 5 mAP50 3 states 0.675 (t1 0.02), mean crops 2.61
+val topk 8 mAP50 3 states 0.699 (t1 0.02), mean crops 3.09
+val topk 12 mAP50 3 states 0.699 (t1 0.02), mean crops 3.23
+val topk 20 mAP50 3 states 0.699 (t1 0.02), mean crops 3.24
+val topk 40 mAP50 3 states 0.699 (t1 0.02), mean crops 3.24
+test stage 2 done 284 s
+test topk 1 mAP50 3 states 0.475 (t1 0.02), mean crops 0.86
+test topk 2 mAP50 3 states 0.839 (t1 0.02), mean crops 1.58
+test topk 3 mAP50 3 states 0.889 (t1 0.02), mean crops 1.91
+test topk 5 mAP50 3 states 0.891 (t1 0.02), mean crops 2.12
+test topk 8 mAP50 3 states 0.891 (t1 0.02), mean crops 2.14
+test topk 12 mAP50 3 states 0.891 (t1 0.02), mean crops 2.14
+test topk 20 mAP50 3 states 0.891 (t1 0.02), mean crops 2.14
+test topk 40 mAP50 3 states 0.891 (t1 0.02), mean crops 2.14

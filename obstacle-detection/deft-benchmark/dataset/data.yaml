@@ -1,0 +1,15 @@
+train: ./train/images
+val: ./val/images
+test: ./test/images
+nc: 10
+names:
+- 3-way-intersection
+- 4-way-intersection
+- stop
+- pedestrian-crossing
+- car
+- red-light
+- green-light
+- yellow-light
+- slow
+- traffic-light

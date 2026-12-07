@@ -1,0 +1,12 @@
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n640_seed1 val frames 719 mAP50 4cls 0.547 3states 0.616 weighted 0.704 {'red': 0.722, 'green': 0.838, 'yellow': 0.289, 'off': 0.338}
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n640_seed2 val frames 719 mAP50 4cls 0.548 3states 0.619 weighted 0.704 {'red': 0.723, 'green': 0.838, 'yellow': 0.296, 'off': 0.334}
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n960_seed1 val frames 719 mAP50 4cls 0.617 3states 0.694 weighted 0.784 {'red': 0.831, 'green': 0.91, 'yellow': 0.342, 'off': 0.384}
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n960_seed2 val frames 719 mAP50 4cls 0.614 3states 0.682 weighted 0.780 {'red': 0.823, 'green': 0.902, 'yellow': 0.321, 'off': 0.409}
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n1280_seed1 val frames 719 mAP50 4cls 0.653 3states 0.722 weighted 0.812 {'red': 0.865, 'green': 0.921, 'yellow': 0.38, 'off': 0.447}
+YOLO11n summary (fused): 101 layers, 2,582,932 parameters, 0 gradients, 6.3 GFLOPs
+n1280_seed2 val frames 719 mAP50 4cls 0.651 3states 0.721 weighted 0.812 {'red': 0.871, 'green': 0.922, 'yellow': 0.371, 'off': 0.438}

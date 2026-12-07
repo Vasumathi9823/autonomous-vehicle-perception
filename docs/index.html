@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Autonomous Vehicle Perception · Dynamics and Control Lab, IIT Madras</title>
+<meta name="description" content="Finding and reading distant traffic lights with a two stage cascade, tested on a one tenth scale vehicle and on public road data.">
+<style>
+  :root{--bg:#f6f9fd;--ink:#14253a;--mut:#4b6279;--card:#fff;--line:#d9e4f1;--acc:#1f5fa8;--acc2:#e63946;--ok:#2a8f4f}
+  @media (prefers-color-scheme:dark){:root{--bg:#0b1522;--ink:#e8f0fa;--mut:#9db4cc;--card:#122238;--line:#223a57;--acc:#6fb0ff}}
+  *{box-sizing:border-box} html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif}
+  a{color:var(--acc)} img{max-width:100%;height:auto;display:block}
+  header.hero img{width:100%}
+  nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  nav ul{max-width:1040px;margin:0 auto;padding:0 18px;display:flex;gap:22px;list-style:none;overflow-x:auto}
+  nav a{display:block;padding:12px 0;text-decoration:none;color:var(--mut);font-weight:600;font-size:14px;white-space:nowrap}
+  nav a:hover{color:var(--acc)}
+  main{max-width:1040px;margin:0 auto;padding:12px 18px 60px}
+  section{padding:34px 0 6px} h2{font-size:26px;margin:0 0 6px} h3{margin:22px 0 6px}
+  .lead{font-size:19px;color:var(--mut);max-width:820px}
+  .grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+  .card h3{margin:0 0 6px;font-size:17px}.card p{margin:0;color:var(--mut);font-size:15px}
+  .kpi{font-size:34px;font-weight:700;color:var(--acc);line-height:1.1}.kpi small{display:block;font-size:13px;font-weight:500;color:var(--mut);margin-top:6px}
+  figure{margin:18px 0} figcaption{font-size:14px;color:var(--mut);margin-top:6px}
+  table{border-collapse:collapse;width:100%;font-size:15px;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{padding:9px 12px;border-bottom:1px solid var(--line);text-align:right} th:first-child,td:first-child{text-align:left}
+  th{background:color-mix(in srgb,var(--acc) 10%,var(--card));font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  tr.hl td{font-weight:700;color:var(--acc)}
+  .note{border-left:4px solid var(--acc2);padding:8px 14px;background:color-mix(in srgb,var(--acc2) 8%,var(--card));border-radius:0 10px 10px 0;margin:16px 0}
+  code{background:color-mix(in srgb,var(--acc) 10%,var(--card));padding:1px 6px;border-radius:5px;font-size:.92em}
+  pre{background:#0e1a2b;color:#dbe8f7;padding:14px 16px;border-radius:10px;overflow:auto;font-size:14px}
+  footer{border-top:1px solid var(--line);padding:22px 18px;text-align:center;color:var(--mut);font-size:14px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero"><img src="hero.svg" alt="Animated banner: a scaled vehicle approaches a traffic light, the detector reads the lit lamp, and the vehicle stops on red and drives on at green"></header>
+<nav><ul>
+  <li><a href="#idea">The idea</a></li><li><a href="#demo">Demos</a></li><li><a href="#results">Results</a></li>
+  <li><a href="#testbed">Testbed</a></li><li><a href="#data">Data</a></li><li><a href="#run">Run it</a></li>
+  <li><a href="https://github.com/Vasumathi9823/autonomous-vehicle-perception">GitHub</a></li>
+</ul></nav>
+<main>
+
+<section id="idea">
+  <h2>Seeing small things early</h2>
+  <p class="lead">At a safe stopping distance, the lit lamp of a traffic light covers only a few pixels of the camera image. Real time detectors work on a downsampled image, and the usual remedies for small objects multiply the computation. This project spends pixels <em>only where lights are</em>.</p>
+  <figure><img src="pipeline.svg" alt="Animated pipeline of the two stage cascade"><figcaption>A first detector finds signal heads in a downsampled image. A second detector, the same compact network, reads the lamp state on crops of the full resolution image. The controller decides to stop or go.</figcaption></figure>
+  <figure><img src="block_diagram.png" alt="Block diagram of the closed loop system"><figcaption>Closed loop system on the scaled vehicle, from camera to speed and steering commands.</figcaption></figure>
+</section>
+
+<section id="demo">
+  <h2>Demos</h2>
+  <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(300px,1fr))">
+    <figure class="card"><img src="cascade_bstld.gif" alt="Cascade on a public driving video" loading="lazy"><figcaption>Public driving video (BSTLD). Gray: stage 1 proposals. Colored: stage 2 states. Right: the crops stage 2 reads.</figcaption></figure>
+    <figure class="card"><img src="cascade_testbed.gif" alt="Detector on the scaled testbed" loading="lazy"><figcaption>Scaled testbed. Stage 1 detects all classes, stage 2 reads the light state.</figcaption></figure>
+  </div>
+  <p style="color:var(--mut);font-size:14px">Illustrations at a fixed display threshold, not benchmarks.</p>
+</section>
+
+<section id="results">
+  <h2>Results on a public test video</h2>
+  <div class="grid">
+    <div class="card"><div class="kpi">+14.2<small>points of recall for heads 4 to 8 px wide, at a 640 px input (95 % interval 11.2 to 17.3)</small></div></div>
+    <div class="card"><div class="kpi">62 %<small>of the computation of the 1280 px detector for comparable accuracy (960 px first stage)</small></div></div>
+    <div class="card"><div class="kpi">11 to 38 %<small>of the computation of a larger network, a finer feature map and tiled inference, for comparable mAP</small></div></div>
+  </div>
+  <h3>Mean of three training runs, AP at IoU 0.5</h3>
+  <table>
+    <tr><th>System</th><th>Input</th><th>GFLOPs</th><th>mAP</th><th>AP 4 to 8 px</th></tr>
+    <tr><td>YOLO11n</td><td>640</td><td>3.97</td><td>0.624</td><td>0.530</td></tr>
+    <tr class="hl"><td>Cascade</td><td>640</td><td>4.87</td><td>0.817</td><td>0.809</td></tr>
+    <tr><td>YOLO11n</td><td>960</td><td>8.43</td><td>0.755</td><td>0.702</td></tr>
+    <tr class="hl"><td>Cascade</td><td>960</td><td>9.37</td><td>0.864</td><td>0.836</td></tr>
+    <tr><td>YOLO11n</td><td>1280</td><td>15.21</td><td>0.857</td><td>0.819</td></tr>
+    <tr><td>Cascade</td><td>1280</td><td>16.11</td><td>0.888</td><td>0.861</td></tr>
+  </table>
+  <figure><img src="results.png" alt="Recall against signal head width, and mAP against computation" loading="lazy"><figcaption>Left: recall at the operating threshold against signal head width. Right: mAP against computation per frame.</figcaption></figure>
+  <div class="note"><strong>Limits.</strong> At the full 1280 px input the recall gain is not significant, and on BDD100K the cascade gave no gain. The cascade gains by finding more small lights, not by correcting a wrongly read state. Equivalence with the 1280 px detector is not claimed.</div>
+</section>
+
+<section id="testbed">
+  <h2>The scaled testbed</h2>
+  <p>A one tenth scale vehicle (Quanser QCar) drives an indoor track with lane markings, stop signs, pedestrian crossings, intersections and a programmable LED traffic light. Scaling shrinks objects in the image the way distance does on a real road, so the few pixel problem can be studied repeatably and safely.</p>
+  <figure><img src="testbed.png" alt="The scaled vehicle and three testbed frames with the crops stage 2 reads" loading="lazy"><figcaption>Signal heads of 53, 101 and 67 px on the testbed, each with the crop that stage 2 reads.</figcaption></figure>
+  <div class="note"><strong>Status.</strong> The method and its public data evaluation are complete. The closed loop recordings on the new black base track (RealSense D435, Jetson TX2) are in preparation, so no testbed result of the cascade is claimed yet.</div>
+</section>
+
+<section id="data">
+  <h2>Data</h2>
+  <figure><img src="deft_montage.jpg" alt="Twelve annotated DEFT frames" loading="lazy"><figcaption>DEFT: 2,768 images, 7,431 instances, 10 classes, released under CC BY 4.0. Version 1 test scores are optimistic because of near duplicate frames across splits.</figcaption></figure>
+  <figure><img src="deft_classes.png" alt="DEFT class distribution" loading="lazy" style="max-width:640px"></figure>
+  <p>BSTLD, BDD100K, KITTI and GTSDB are not redistributed. See the <a href="https://github.com/Vasumathi9823/autonomous-vehicle-perception/blob/main/obstacle-detection/docs/DATASETS.md">dataset guide</a>.</p>
+</section>
+
+<section id="run">
+  <h2>Run it</h2>
+<pre>git clone https://github.com/Vasumathi9823/autonomous-vehicle-perception.git
+cd autonomous-vehicle-perception/obstacle-detection
+pip install -r requirements.txt
+python traffic-light-cascade/src/demo_cascade.py --frames scaled-testbed/sample-frames --out demo.gif</pre>
+  <p>Method, experiments, datasets, testbed and reproduction notes are in <a href="https://github.com/Vasumathi9823/autonomous-vehicle-perception/tree/main/obstacle-detection/docs">obstacle-detection/docs</a>.</p>
+</section>
+</main>
+<footer>Dynamics and Control Lab · Department of Electrical Engineering · Indian Institute of Technology Madras</footer>
+</body>
+</html>

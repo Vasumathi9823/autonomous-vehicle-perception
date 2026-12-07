@@ -1,0 +1,12 @@
+640 val thresholds {'plain': 0.402, 'cascade': 0.287}
+    plain {'test_precision': 0.93, 'd80': 9.75, 'recall_3_5': 0.034, 'recall_4_8': 0.379, 'recall_5_8': 0.512, 'recall_8_1000': 0.846}
+    cascade {'test_precision': 0.945, 'd80': 8.186, 'recall_3_5': 0.094, 'recall_4_8': 0.509, 'recall_5_8': 0.661, 'recall_8_1000': 0.888}
+    CI {'d_prec': [-2.2, 4.2], 'd_3_5': [3.2, 10.3], 'd_4_8': [9.9, 15.7], 'd_5_8': [11.6, 17.6], 'gain_dist': [-4.0, 48.7]} | distance gain 19.1%
+960 val thresholds {'plain': 0.344, 'cascade': 0.285}
+    plain {'test_precision': 0.917, 'd80': 9.688, 'recall_3_5': 0.258, 'recall_4_8': 0.54, 'recall_5_8': 0.606, 'recall_8_1000': 0.865}
+    cascade {'test_precision': 0.935, 'd80': 8.594, 'recall_3_5': 0.302, 'recall_4_8': 0.601, 'recall_5_8': 0.667, 'recall_8_1000': 0.884}
+    CI {'d_prec': [-1.0, 4.2], 'd_3_5': [0.6, 9.3], 'd_4_8': [3.3, 9.1], 'd_5_8': [3.3, 9.3], 'gain_dist': [2.2, 29.4]} | distance gain 12.7%
+1280 val thresholds {'plain': 0.356, 'cascade': 0.316}
+    plain {'test_precision': 0.938, 'd80': 9.888, 'recall_3_5': 0.327, 'recall_4_8': 0.552, 'recall_5_8': 0.613, 'recall_8_1000': 0.866}
+    cascade {'test_precision': 0.944, 'd80': 9.134, 'recall_3_5': 0.276, 'recall_4_8': 0.568, 'recall_5_8': 0.636, 'recall_8_1000': 0.873}
+    CI {'d_prec': [-1.9, 2.9], 'd_3_5': [-15.6, 4.2], 'd_4_8': [-1.4, 4.5], 'd_5_8': [0.0, 4.8], 'gain_dist': [-3.7, 13.6]} | distance gain 8.3%

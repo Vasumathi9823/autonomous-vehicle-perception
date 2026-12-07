@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 300" width="1000" height="300" role="img" aria-labelledby="t d">
+  <title id="t">Autonomous vehicle stops at a red traffic light that the cascade detector has found</title>
+  <desc id="d">Animated banner. A scaled vehicle approaches a traffic light, the detector draws a box and reads the lit lamp, and the vehicle brakes on red and drives on at green.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0a1830"/>
+      <stop offset="1" stop-color="#143e6b"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a323e"/>
+      <stop offset="1" stop-color="#171c24"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#6fa8dc" fill-opacity="0.22"/>
+    </pattern>
+    <linearGradient id="fov" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#5ad1ff" stop-opacity="0.30"/>
+      <stop offset="1" stop-color="#5ad1ff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="300" fill="url(#bg)"/>
+  <rect width="1000" height="300" fill="url(#dots)"/>
+
+  <!-- title block -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f4f8ff">
+    <text x="48" y="72" font-size="36" font-weight="700">Autonomous Vehicle Perception</text>
+    <text x="50" y="106" font-size="17" fill="#b9d4f2">Finding and reading distant traffic lights on a scaled testbed</text>
+    <text x="50" y="136" font-size="13.5" fill="#8fb5dd" letter-spacing="0.6">DYNAMICS AND CONTROL LAB  ·  DEPARTMENT OF ELECTRICAL ENGINEERING  ·  IIT MADRAS</text>
+    <g font-size="12.5" fill="#cfe3f8">
+      <rect x="48" y="152" width="118" height="24" rx="12" fill="#ffffff" fill-opacity="0.10"/>
+      <text x="64" y="168">Two stage cascade</text>
+      <rect x="176" y="152" width="128" height="24" rx="12" fill="#ffffff" fill-opacity="0.10"/>
+      <text x="192" y="168">YOLO11 detectors</text>
+      <rect x="314" y="152" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.10"/>
+      <text x="330" y="168">Scaled testbed</text>
+      <rect x="428" y="152" width="104" height="24" rx="12" fill="#ffffff" fill-opacity="0.10"/>
+      <text x="444" y="168">Jetson edge</text>
+    </g>
+  </g>
+
+  <!-- road -->
+  <rect x="0" y="236" width="1000" height="64" fill="url(#road)"/>
+  <rect x="0" y="234" width="1000" height="3" fill="#8fb5dd" fill-opacity="0.5"/>
+  <line x1="0" y1="272" x2="1000" y2="272" stroke="#e9eef6" stroke-width="3" stroke-dasharray="26 18" stroke-opacity="0.7"/>
+  <!-- stop line -->
+  <rect x="720" y="236" width="6" height="64" fill="#f4f8ff" fill-opacity="0.85"/>
+
+  <!-- traffic light -->
+  <g>
+    <rect x="787" y="118" width="9" height="118" fill="#3b4656"/>
+    <rect x="767" y="52" width="50" height="112" rx="9" fill="#10151d" stroke="#4b5a70" stroke-width="2"/>
+    <circle cx="792" cy="78" r="13" fill="#ff3b3b"><animate attributeName="opacity" calcMode="discrete" values="0.14;0.14;1;0.14;0.14" keyTimes="0;0.33;0.42;0.75;1" dur="12s" repeatCount="indefinite"/></circle>
+    <circle cx="792" cy="108" r="13" fill="#ffc400"><animate attributeName="opacity" calcMode="discrete" values="0.14;1;0.14;0.14" keyTimes="0;0.33;0.42;1" dur="12s" repeatCount="indefinite"/></circle>
+    <circle cx="792" cy="138" r="13" fill="#2ee06b"><animate attributeName="opacity" calcMode="discrete" values="1;0.14;1;1" keyTimes="0;0.33;0.75;1" dur="12s" repeatCount="indefinite"/></circle>
+    <!-- detector box on the signal head -->
+    <rect x="757" y="42" width="70" height="132" rx="4" fill="none" stroke-width="2.4" stroke-dasharray="7 4">
+      <animate attributeName="stroke" calcMode="discrete" values="#2ee06b;#ffc400;#ff3b3b;#2ee06b;#2ee06b" keyTimes="0;0.33;0.42;0.75;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">
+      <text x="757" y="36" fill="#2ee06b"><animate attributeName="opacity" calcMode="discrete" values="1;0;0;1;1" keyTimes="0;0.33;0.42;0.75;1" dur="12s" repeatCount="indefinite"/>green 0.93</text>
+      <text x="757" y="36" fill="#ffc400"><animate attributeName="opacity" calcMode="discrete" values="0;1;0;0" keyTimes="0;0.33;0.42;1" dur="12s" repeatCount="indefinite"/>yellow 0.88</text>
+      <text x="757" y="36" fill="#ff3b3b"><animate attributeName="opacity" calcMode="discrete" values="0;0;1;0;0" keyTimes="0;0.33;0.42;0.75;1" dur="12s" repeatCount="indefinite"/>red 0.95</text>
+    </g>
+  </g>
+
+  <!-- stage 2 inset -->
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <line x1="817" y1="104" x2="852" y2="96" stroke="#8fb5dd" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <rect x="852" y="50" width="108" height="104" rx="8" fill="#0e1520" stroke="#8fb5dd" stroke-width="1.4"/>
+    <circle cx="906" cy="96" r="26">
+      <animate attributeName="fill" calcMode="discrete" values="#2ee06b;#ffc400;#ff3b3b;#2ee06b;#2ee06b" keyTimes="0;0.33;0.42;0.75;1" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <text x="906" y="142" font-size="11.5" fill="#b9d4f2" text-anchor="middle">stage 2 crop</text>
+    <text x="906" y="66" font-size="10.5" fill="#8fb5dd" text-anchor="middle">160 × 160</text>
+  </g>
+
+  <!-- vehicle, camera cone, wheels and brake light follow the same 12 s timeline -->
+  <g>
+    <animateTransform attributeName="transform" type="translate" calcMode="spline"
+      values="-170 0; 440 0; 570 0; 570 0; 1180 0" keyTimes="0;0.33;0.42;0.75;1"
+      keySplines="0.25 0.1 0.55 1; 0.2 0.7 0.4 1; 0 0 1 1; 0.55 0 0.9 0.6" dur="12s" repeatCount="indefinite"/>
+    <polygon points="140,222 560,170 560,262" fill="url(#fov)"/>
+    <ellipse cx="72" cy="258" rx="74" ry="6" fill="#000" fill-opacity="0.35"/>
+    <path d="M0 252 Q0 238 14 235 L40 231 Q52 208 78 208 L104 208 Q118 208 126 230 L142 235 Q150 238 150 252 Z" fill="#eef3fa"/>
+    <path d="M52 231 L64 213 L86 213 L86 231 Z" fill="#5fa0d8"/>
+    <path d="M92 231 L92 213 L106 213 L120 231 Z" fill="#5fa0d8"/>
+    <rect x="62" y="198" width="26" height="10" rx="3" fill="#2d3748"/>
+    <rect x="66" y="193" width="6" height="6" fill="#e63946"/>
+    <rect x="-2" y="238" width="7" height="10" rx="2" fill="#ff3b3b">
+      <animate attributeName="opacity" calcMode="discrete" values="0.25;1;0.25;0.25" keyTimes="0;0.33;0.75;1" dur="12s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="146" cy="244" r="3.4" fill="#fff6c7"/>
+    <g transform="translate(34 256)">
+      <circle r="14" fill="#10151d"/>
+      <g><animateTransform attributeName="transform" type="rotate" calcMode="spline" values="0;1000;1450;1450;2600" keyTimes="0;0.33;0.42;0.75;1" keySplines="0.25 0.1 0.55 1; 0.2 0.7 0.4 1; 0 0 1 1; 0.55 0 0.9 0.6" dur="12s" repeatCount="indefinite"/>
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#aab7c8" stroke-width="2.4"/><line x1="0" y1="-10" x2="0" y2="10" stroke="#aab7c8" stroke-width="2.4"/>
+      </g>
+      <circle r="4" fill="#aab7c8"/>
+    </g>
+    <g transform="translate(116 256)">
+      <circle r="14" fill="#10151d"/>
+      <g><animateTransform attributeName="transform" type="rotate" calcMode="spline" values="0;1000;1450;1450;2600" keyTimes="0;0.33;0.42;0.75;1" keySplines="0.25 0.1 0.55 1; 0.2 0.7 0.4 1; 0 0 1 1; 0.55 0 0.9 0.6" dur="12s" repeatCount="indefinite"/>
+        <line x1="-10" y1="0" x2="10" y2="0" stroke="#aab7c8" stroke-width="2.4"/><line x1="0" y1="-10" x2="0" y2="10" stroke="#aab7c8" stroke-width="2.4"/>
+      </g>
+      <circle r="4" fill="#aab7c8"/>
+    </g>
+  </g>
+</svg>
